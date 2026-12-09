@@ -1,12 +1,12 @@
 # RegalDex
 
-> RegalDex ist eine App von Dexware. Regalprüfung nach DIN EN 15635 per App: wöchentliche Sichtkontrolle, jährliche Experteninspektion, Schäden im Ampelverfahren und Regal-Prüfbuch als PDF. Android-App bei Google Play, am iPhone im Browser. Gratis: 1 Lager in vollem Umfang; Pro 9,99 € im Monat oder 79,99 € im Jahr.
+> RegalDex ist eine App von Dexware. Regalprüfung angelehnt an DIN EN 15635 per App: wöchentliche Sichtkontrolle, jährliche Experteninspektion, Schäden im Ampelverfahren und Regal-Prüfbuch als PDF. Android-App bei Google Play, am iPhone im Browser. Gratis: 1 Lager in vollem Umfang; Pro 9,99 € im Monat oder 79,99 € im Jahr.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://regaldex.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
 
 ## Was RegalDex macht
 
-- Zwölf Prüfpunkte, eine Ampel: Die Checkliste nach DIN EN 15635 reicht vom Anfahrschutz über Stützen, Traversen und Sicherungsstifte bis zum Belastungsschild. Grün heißt beobachten, Orange entlasten, Rot sofort sperren, und die Sperrung steht mit im Bericht.
+- Zwölf Prüfpunkte, eine Ampel: Die Checkliste angelehnt an DIN EN 15635 reicht vom Anfahrschutz über Stützen, Traversen und Sicherungsstifte bis zum Belastungsschild. Grün heißt beobachten, Orange entlasten, Rot sofort sperren, und die Sperrung steht mit im Bericht.
 - Regalzeilen mit Fach- und Feldlast: Für jede Zeile Typ, Hersteller und Baujahr sowie die Werte vom Belastungsschild. Meldet der Sicherheitsbeauftragte bei der Wochenrunde eine verbogene Traverse, hängt der Schaden genau an dieser Zeile.
 - Ein Prüfbuch, das niemand umschreibt: Ein PDF je Lager und Zeitraum, samt Rechtsgrundlage für dein Land, für Versicherung, BG oder den nächsten Termin mit dem Regalinspekteur. Gespeicherte Inspektionen bleiben, wie sie sind; Korrekturen laufen über ein Storno mit Begründung.
 
@@ -37,6 +37,7 @@ Für Lagerleitung, Logistik, Handel und Handwerk.
 
 ## Was RegalDex nicht ist
 
+- Keine Behörden-App: RegalDex ist ein privates Produkt von Dexware und steht in keiner Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden.
 - Kein Ersatz für die befähigte Person: RegalDex unterstützt ausschließlich bei der Dokumentation und ersetzt keine fachliche Beurteilung. Die Bewertung trifft die befähigte Person, die App hält sie fest.
 - Keine Rechtsberatung: Die Ratgeber von RegalDex geben die Vorschriften allgemein verständlich wieder und ersetzen keine Rechtsberatung.
 - Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft RegalDex im Browser (Regalinspektionen dokumentieren — mit Checkliste, Fotos und Unterschrift). QR-Scan, Erinnerungen und einige Extras gibt es vorerst nur in der Android-App.
@@ -46,7 +47,7 @@ Für Lagerleitung, Logistik, Handel und Handwerk.
 - Was verlangt die DIN EN 15635 bei der Regalinspektion? Zwei Ebenen: eine regelmäßige Sichtkontrolle, meist wöchentlich, und mindestens alle 12 Monate eine Experteninspektion durch eine fachlich befähigte Person.
 - Wer darf die Regalinspektion durchführen? Die wöchentliche Sichtkontrolle übernimmt eine vom Betreiber beauftragte, unterwiesene Person, die jährliche Experteninspektion eine fachlich befähigte Person (Regalinspekteur), etwa ein entsprechend geschulter interner Mitarbeiter oder ein externer Sachkundiger.
 - Ist die Regalprüfung gesetzlich Pflicht? Ja. Lagerregale sind Arbeitsmittel im Sinne der BetrSichV, der Arbeitgeber lässt sie auf Grundlage seiner Gefährdungsbeurteilung prüfen. In Österreich und der Schweiz gibt es keine eigene gesetzliche Frist für ortsfeste Regale, dort zählen Norm und Gefährdungsbeurteilung.
-- Gibt es eine App für die Regalprüfung nach DIN EN 15635? Ja. RegalDex ist genau dafür gebaut: die 12 Prüfpunkte nach DIN EN 15635, Schäden mit Foto und Ampel, Regalzeilen mit Fach- und Feldlast und am Ende ein PDF fürs Prüfbuch.
+- Gibt es eine App für die Regalprüfung nach DIN EN 15635? Ja. RegalDex ist genau dafür gebaut: 12 Prüfpunkte angelehnt an DIN EN 15635, Schäden mit Foto und Ampel, Regalzeilen mit Fach- und Feldlast und am Ende ein PDF fürs Prüfbuch.
 - Welche Regalschäden kommen am häufigsten vor? Angefahrene Stützen durch Staplerkontakt, verbogene Traversen, fehlende Sicherungsstifte, überschrittene Fach- oder Feldlast, fehlende Belastungsschilder sowie lockere Fußplatten und Bodenanker.
 - Was ist der Unterschied zwischen Fachlast und Feldlast? Die Fachlast gilt für eine einzelne Ebene, die Feldlast für alle Ebenen eines Regalfelds zusammen. Beide Grenzen gelten gleichzeitig, und die Feldlast ist oft kleiner als die Summe der Fachlasten.
 - Gibt es RegalDex auch am PC? Ja — im Dexware-Dashboard siehst du Lager, Inspektionen, Schäden und Prüfberichte im Browser.
