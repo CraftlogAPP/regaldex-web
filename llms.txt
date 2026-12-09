@@ -65,7 +65,7 @@ Für Lagerleitung, Logistik, Handel und Handwerk.
 
 ## Gratis-Werkzeuge
 
-- [Regalinspektion DIN EN 15635: Protokoll online](https://regaldex.dexware.app/regalpruefung-protokoll-online.html): Protokoll für Regalprüfung und Regalinspektion nach DIN EN 15635 kostenlos online ausfüllen: 12 Prüfpunkte, Ampel mit Grenzwerten, PDF. Ohne Konto.
+- [Regalinspektion DIN EN 15635: Protokoll online](https://regaldex.dexware.app/regalpruefung-protokoll-online.html): Protokoll für Regalprüfung und Regalinspektion angelehnt an DIN EN 15635 gratis online ausfüllen: 12 Prüfpunkte, Ampel mit Grenzwerten, PDF. Ohne Konto.
 
 ## Ratgeber
 
