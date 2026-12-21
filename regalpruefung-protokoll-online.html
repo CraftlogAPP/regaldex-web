@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="dxu dxu-rat">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Regalinspektion DIN EN 15635: Protokoll online | RegalDex</title>
   <meta name="description" content="Protokoll für Regalprüfung und Regalinspektion angelehnt an DIN EN 15635 gratis online ausfüllen: 12 Prüfpunkte, Ampel mit Grenzwerten, PDF. Ohne Konto." />
   <meta name="robots" content="all" />
-  <meta name="theme-color" content="#F7F6F3" />
+  <meta name="theme-color" content="#13110c" />
   <!-- seo:start -->
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
@@ -39,39 +39,39 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      background: var(--paper); color: var(--ink);
+      background: #232017; color: #d8dde3;
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden;
     }
     .wrap { max-width: 820px; margin: 0 auto; padding: 0 24px; }
-    a { color: var(--amber-deep); }
+    a { color: #f9bc76; }
 
     /* Header — identisch zur Startseite */
-    .sitehead { position: sticky; top: 0; z-index: 50; background: rgba(247,246,243,.92);
+    .sitehead { position: sticky; top: 0; z-index: 50; background: rgba(35,32,23,0.92);
       -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-      border-bottom: 3px solid var(--steel); }
+      border-bottom: 3px solid #1C232C; }
     header { padding: 14px 0; display: flex; align-items: center; gap: 12px; }
     .logo { width: 40px; height: 40px; border-radius: 10px; overflow: hidden;
-      box-shadow: 4px 4px 0 var(--amber); }
+      box-shadow: 4px 4px 0 #F59E0B; }
     .logo img { width: 100%; height: 100%; display: block; }
     .brand { font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
-    .brand b { color: var(--amber-deep); }
+    .brand b { color: #f9bc76; }
     .sitehead nav { margin-left: auto; display: flex; gap: 18px; font-size: 14px; font-weight: 700; }
-    .sitehead nav a { color: var(--steel); text-decoration: none; }
-    .sitehead nav a:hover { color: var(--amber-deep); }
+    .sitehead nav a { color: #d5dae0; text-decoration: none; }
+    .sitehead nav a:hover { color: #f9bc76; }
     @media (max-width: 560px) { .sitehead nav { display: none; } }
 
     /* Artikelkopf */
     .article-head { padding: 56px 0 12px; }
-    .kicker { display: inline-block; background: var(--steel); color: #fff; font-size: 12.5px;
+    .kicker { display: inline-block; background: #1C232C; color: #fff; font-size: 12.5px;
       font-weight: 800; letter-spacing: .6px; padding: 7px 14px; border-radius: 999px; margin-bottom: 22px; }
     h1 { font-size: clamp(30px, 4.6vw, 46px); font-weight: 900; letter-spacing: -1.2px; line-height: 1.12; }
     .marker { position: relative; }
     .marker::after { content: ''; position: absolute; left: -2%; right: -2%; bottom: 4%; height: 34%;
-      background: var(--sand); z-index: -1; border-radius: 4px; transform: rotate(-1deg); }
-    .stand { color: var(--muted); font-size: 14px; margin-top: 20px; }
-    .lead { font-size: 19px; color: var(--muted); margin-top: 18px; }
-    .lead strong { color: var(--ink); }
+      background: #FDE68A; z-index: -1; border-radius: 4px; transform: rotate(-1deg); }
+    .stand { color: #abb0b7; font-size: 14px; margin-top: 20px; }
+    .lead { font-size: 19px; color: #abb0b7; margin-top: 18px; }
+    .lead strong { color: #d8dde3; }
 
     .wave { display: block; width: 100%; height: 44px; }
 
@@ -82,87 +82,87 @@
     article p { font-size: 16.5px; margin-bottom: 14px; }
     article ul, article ol { margin: 6px 0 16px; padding-left: 24px; }
     article li { font-size: 16.5px; margin-bottom: 7px; }
-    article strong { color: var(--ink); }
+    article strong { color: #d8dde3; }
 
-    .eyebrow { color: var(--amber-deep); font-size: 13px; font-weight: 900; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 4px; }
+    .eyebrow { color: #f9bc76; font-size: 13px; font-weight: 900; letter-spacing: 1.4px; text-transform: uppercase; margin-bottom: 4px; }
 
     /* Inhaltsverzeichnis */
-    .toc { background: var(--card); border: 2px solid var(--steel); border-radius: 14px;
-      padding: 22px 24px; box-shadow: 6px 6px 0 var(--border); margin: 30px 0 8px; }
-    .toc strong { display: block; font-size: 14px; letter-spacing: .5px; text-transform: uppercase; color: var(--steel); margin-bottom: 10px; }
+    .toc { background: #1e1b12; border: 2px solid #1C232C; border-radius: 14px;
+      padding: 22px 24px; box-shadow: 6px 6px 0 #2b2922; margin: 30px 0 8px; }
+    .toc strong { display: block; font-size: 14px; letter-spacing: .5px; text-transform: uppercase; color: #d5dae0; margin-bottom: 10px; }
     .toc ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
     .toc a { text-decoration: none; font-weight: 700; font-size: 15.5px; }
     .toc a:hover { text-decoration: underline; }
 
     /* Info-/Merk-Box */
-    .note { background: var(--amber-soft); border: 2px solid var(--amber); border-radius: 14px;
-      padding: 18px 20px; margin: 20px 0; box-shadow: 5px 5px 0 var(--border); }
-    .note b { color: var(--steel-night); }
+    .note { background: #373016; border: 2px solid #F59E0B; border-radius: 14px;
+      padding: 18px 20px; margin: 20px 0; box-shadow: 5px 5px 0 #2b2922; }
+    .note b { color: #d8dde3; }
 
     /* Ampel-Karten */
     .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
-    .dot.g { background: var(--ampel-gruen); } .dot.o { background: var(--ampel-orange); } .dot.r { background: var(--ampel-rot); }
+    .dot.g { background: #16A34A; } .dot.o { background: #EA580C; } .dot.r { background: #DC2626; }
     .ampel { display: grid; gap: 16px; margin: 22px 0; }
-    .ampel-card { background: var(--card); border: 2px solid var(--steel); border-left-width: 10px;
-      border-radius: 12px; padding: 18px 20px; box-shadow: 5px 5px 0 var(--border); }
-    .ampel-card.g { border-left-color: var(--ampel-gruen); }
-    .ampel-card.o { border-left-color: var(--ampel-orange); }
-    .ampel-card.r { border-left-color: var(--ampel-rot); }
+    .ampel-card { background: #1e1b12; border: 2px solid #1C232C; border-left-width: 10px;
+      border-radius: 12px; padding: 18px 20px; box-shadow: 5px 5px 0 #2b2922; }
+    .ampel-card.g { border-left-color: #16A34A; }
+    .ampel-card.o { border-left-color: #EA580C; }
+    .ampel-card.r { border-left-color: #DC2626; }
     .ampel-card h3 { margin: 0 0 4px; font-size: 18px; }
-    .ampel-card p { margin: 0; font-size: 15.5px; color: var(--muted); }
+    .ampel-card p { margin: 0; font-size: 15.5px; color: #abb0b7; }
 
     /* Sticker-Karten für Schadensbilder */
     .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 22px 0; }
-    .sticker { background: var(--card); border: 2px solid var(--steel); border-radius: 14px;
-      padding: 20px; box-shadow: 6px 6px 0 var(--border); }
+    .sticker { background: #1e1b12; border: 2px solid #1C232C; border-radius: 14px;
+      padding: 20px; box-shadow: 6px 6px 0 #2b2922; }
     .sticker .chip { width: 46px; height: 46px; border-radius: 10px; display: grid; place-items: center;
-      font-size: 22px; margin-bottom: 12px; background: var(--amber-soft); border: 2px solid var(--amber); }
-    .sticker:nth-child(3n+2) .chip { background: var(--steelblue-soft); border-color: var(--steelblue); }
-    .sticker:nth-child(3n) .chip { background: var(--sand); border-color: #D9A50A; }
+      font-size: 22px; margin-bottom: 12px; background: #373016; border: 2px solid #F59E0B; }
+    .sticker:nth-child(3n+2) .chip { background: #19232d; border-color: #5B7185; }
+    .sticker:nth-child(3n) .chip { background: #FDE68A; border-color: #D9A50A; }
     .sticker h3 { font-size: 16.5px; font-weight: 800; margin: 0 0 5px; }
-    .sticker p { font-size: 14.5px; color: var(--muted); margin: 0; }
+    .sticker p { font-size: 14.5px; color: #abb0b7; margin: 0; }
 
     /* Fristen-Tabelle */
     .table-scroll { overflow-x: auto; margin: 20px 0; }
-    table { width: 100%; border-collapse: collapse; background: var(--card);
-      border: 2px solid var(--steel); border-radius: 12px; overflow: hidden; min-width: 480px; }
-    th, td { text-align: left; padding: 13px 16px; font-size: 15px; border-bottom: 1px solid var(--border); }
-    th { background: var(--steel-night); color: #fff; font-weight: 800; font-size: 13.5px; letter-spacing: .4px; }
+    table { width: 100%; border-collapse: collapse; background: #1e1b12;
+      border: 2px solid #1C232C; border-radius: 12px; overflow: hidden; min-width: 480px; }
+    th, td { text-align: left; padding: 13px 16px; font-size: 15px; border-bottom: 1px solid #39362d; }
+    th { background: #171D24; color: #fff; font-weight: 800; font-size: 13.5px; letter-spacing: .4px; }
     tr:last-child td { border-bottom: none; }
-    td strong { color: var(--steel); }
+    td strong { color: #d5dae0; }
 
     /* FAQ */
     .faq { margin: 22px 0; display: grid; gap: 14px; }
-    .faq details { background: var(--card); border: 2px solid var(--steel); border-radius: 12px;
-      padding: 4px 20px; box-shadow: 5px 5px 0 var(--border); }
+    .faq details { background: #1e1b12; border: 2px solid #1C232C; border-radius: 12px;
+      padding: 4px 20px; box-shadow: 5px 5px 0 #2b2922; }
     .faq summary { cursor: pointer; font-weight: 800; font-size: 16.5px; padding: 14px 0; list-style: none; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::before { content: '＋'; color: var(--amber-deep); font-weight: 900; margin-right: 10px; }
+    .faq summary::before { content: '＋'; color: #f9bc76; font-weight: 900; margin-right: 10px; }
     .faq details[open] summary::before { content: '−'; }
-    .faq details p { font-size: 15.5px; color: var(--muted); margin: 0 0 16px; }
+    .faq details p { font-size: 15.5px; color: #abb0b7; margin: 0 0 16px; }
 
     /* CTA */
-    .cta { background: var(--steel-night); color: #EEF1F5; border-radius: 18px;
-      padding: 34px 30px; border: 2px solid var(--steel); box-shadow: 8px 8px 0 var(--amber-soft); margin: 40px 0 12px; }
+    .cta { background: #171D24; color: #EEF1F5; border-radius: 18px;
+      padding: 34px 30px; border: 2px solid #1C232C; box-shadow: 8px 8px 0 #373016; margin: 40px 0 12px; }
     .cta-pill { display: inline-block; font-size: 12px; font-weight: 900; letter-spacing: 1.2px;
-      text-transform: uppercase; color: var(--steel-night); background: var(--amber); padding: 6px 14px; border-radius: 999px; }
+      text-transform: uppercase; color: #171D24; background: #F59E0B; padding: 6px 14px; border-radius: 999px; }
     .cta h2 { color: #fff; margin: 14px 0 8px; }
-    .cta p { color: #939CA8; font-size: 15.5px; max-width: 620px; }
+    .cta p { color: #919aa6; font-size: 15.5px; max-width: 620px; }
     .cta p b { color: #EEF1F5; }
     .btn { display: inline-block; font-weight: 800; font-size: 16px; padding: 14px 26px; margin-top: 20px;
-      border-radius: 10px; text-decoration: none; color: var(--steel-night); background: var(--amber);
-      border: 2px solid var(--amber); box-shadow: 5px 5px 0 rgba(245,158,11,.25);
+      border-radius: 10px; text-decoration: none; color: #171D24; background: #F59E0B;
+      border: 2px solid #F59E0B; box-shadow: 5px 5px 0 rgba(245,158,11,.25);
       transition: transform .12s ease, box-shadow .12s ease; }
-    .btn:hover { transform: translate(2px, 2px); box-shadow: 3px 3px 0 rgba(245,158,11,.25); background: var(--amber-deep); color: #fff; }
+    .btn:hover { transform: translate(2px, 2px); box-shadow: 3px 3px 0 rgba(245,158,11,.25); background: #D97706; color: #fff; }
 
     /* Footer — identisch zur Startseite */
-    .foot { background: var(--steel-night); color: #939CA8; margin-top: 46px; }
+    .foot { background: #171D24; color: #919aa6; margin-top: 46px; }
     .foot-inner { display: flex; flex-wrap: wrap; gap: 18px; justify-content: space-between;
       padding: 30px 0 46px; font-size: 14px; }
     .foot a { color: #DDE5EC; }
     .foot nav { display: flex; gap: 16px; flex-wrap: wrap; }
 
-    .disclaimer { color: var(--muted); font-size: 13px; margin: 30px 0 0; padding-top: 18px; border-top: 1px solid var(--border); }
+    .disclaimer { color: #abb0b7; font-size: 13px; margin: 30px 0 0; padding-top: 18px; border-top: 1px solid #39362d; }
   
     /* Werkzeug Prüfprotokoll online (gen-prueftool.js, 09.12.2026) */
     .pt { --pa: #F59E0B; --pa-t: #B45309; --pa-w: #FEF3C7; --pa-auf: #181D24; --pk: #FFFFFF; --pi: #181D24;
@@ -313,26 +313,15 @@
       .pt-sheet, .pt-sheet * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
+  <!-- dxu:start --><link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin /><link rel="stylesheet" href="/assets/seiten.css?v=2112a" /><script src="/assets/seiten.js?v=2112a" data-inhalt="Auf dieser Seite" defer></script><!-- dxu:ende -->
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Regalinspektion – Checkliste angelehnt an DIN EN 15635: Protokoll online (RegalDex)","url":"https://regaldex.dexware.app/regalpruefung-protokoll-online.html","description":"Protokoll für Regalprüfung und Regalinspektion angelehnt an DIN EN 15635 gratis online ausfüllen: 12 Prüfpunkte, Ampel mit Grenzwerten, PDF. Ohne Konto.","applicationCategory":"BusinessApplication","operatingSystem":"Browser","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"datePublished":"2026-12-09","dateModified":"2026-12-15"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"RegalDex","item":"https://regaldex.dexware.app/"},{"@type":"ListItem","position":2,"name":"Ratgeber","item":"https://regaldex.dexware.app/ratgeber-regalinspektion.html"},{"@type":"ListItem","position":3,"name":"Protokoll online","item":"https://regaldex.dexware.app/regalpruefung-protokoll-online.html"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist das Protokoll für die Regalprüfung wirklich kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du brauchst kein Konto und keine Anmeldung, und es gibt keine Werbung. Du trägst deine Inspektionen ein und speicherst das Protokoll als PDF oder druckst es aus."}},{"@type":"Question","name":"Was gehört ins Protokoll einer Regalinspektion?","acceptedAnswer":{"@type":"Answer","text":"Datum, Ort, prüfende Person, festgestellte Schäden samt Ampeleinstufung und die eingeleiteten Maßnahmen, idealerweise mit Fotos. Nach § 14 BetrSichV sind die Ergebnisse aufzuzeichnen und aufzubewahren. Mehr im Ratgeber Regalinspektion."}},{"@type":"Question","name":"Welche Vorschriften gelten für die Regalprüfung?","acceptedAnswer":{"@type":"Answer","text":"Die Prüfpflicht ergibt sich aus der Betriebssicherheitsverordnung (§ 4 und § 14 BetrSichV), wie geprüft wird, beschreiben die DIN EN 15635 und die DGUV Information 208-061. Art, Umfang und Fristen legt der Arbeitgeber in der Gefährdungsbeurteilung fest; DIN EN 15635 nennt eine wöchentliche Sichtkontrolle und mindestens jährlich eine Experteninspektion. Mehr im Ratgeber Regalinspektion."}},{"@type":"Question","name":"Welche Grenzwerte gelten bei der Regalprüfung?","acceptedAnswer":{"@type":"Answer","text":"Für verformte Stützen wird mit einem geraden Lineal auf 1 m Messlänge gemessen: Bis 5 mm in Gassenrichtung und bis 3 mm quer zur Gasse gilt der Schaden als grün, bei Diagonalen und Horizontalen des Rahmens liegt die Grenze bei 10 mm. Bis zum Doppelten des Grenzwerts ist der Schaden orange, darüber rot. Maßgeblich bleiben der Normtext und die Angaben des Regalherstellers. Schritt für Schritt im Ratgeber Regalinspektion Schritt für Schritt."}},{"@type":"Question","name":"Ersetzt das Werkzeug die Regalinspektion?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die wöchentliche Sichtkontrolle übernimmt eine beauftragte, unterwiesene Person, die Experteninspektion eine fachlich befähigte Person. Das Werkzeug hält nur fest, was sie feststellen."}},{"@type":"Question","name":"Wo werden meine Einträge gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Nur im Browser auf deinem Gerät, damit sie beim nächsten Besuch noch da sind. An uns oder an andere wird nichts übertragen. Auf einem anderen Gerät oder nach dem Löschen der Browserdaten sind die Einträge nicht mehr da. Speichere das Protokoll deshalb regelmäßig als PDF."}},{"@type":"Question","name":"Kann ich das Protokoll am Handy ausfüllen?","acceptedAnswer":{"@type":"Answer","text":"Ja, die Seite funktioniert am Handy, Tablet und PC. Für das PDF tippst du auf „Als PDF speichern“ und wählst im Druckfenster „Als PDF speichern“. Am iPhone geht das über das Druckfenster und dann „Teilen“."}},{"@type":"Question","name":"Was kann die RegalDex-App mehr?","acceptedAnswer":{"@type":"Answer","text":"In der App hängt jeder Schaden mit Foto an der betroffenen Regalzeile, Regalzeilen kennen Fach- und Feldlast, und mit Pro erinnert RegalDex wöchentlich an die Sichtkontrolle. Ein Lager bleibt dauerhaft kostenlos, das PDF hat dann ein Wasserzeichen."}}]}</script>
 </head>
 <body>
-  <div class="sitehead">
-    <div class="wrap">
-      <header>
-        <span class="logo"><img src="regaldex-icon.png" alt="RegalDex" /></span>
-        <span class="brand">Regal<b>Dex</b></span>
-        <nav aria-label="Hauptmenü">
-          <a href="index.html">Start</a>
-          <a href="index.html#funktionen">Funktionen</a>
-          <a href="ratgeber-regalinspektion.html">Ratgeber</a>
-        </nav>
-      </header>
-    </div>
-  </div>
+<!-- dxu:kopf --><div class="dxu-top"><div class="dxu-in"><a class="dxu-brand" href="/"><img src="/assets/apps/regaldex-192.webp" alt="" width="34" height="34" /><span>Regal<b>Dex</b></span></a><nav class="dxu-nav" aria-label="Seiten"><a href="/#funktionen">Funktionen</a><a href="/#preise">Preise</a><a href="/#faq">FAQ</a><a href="/ratgeber-regalinspektion.html">Ratgeber</a><a class="dxu-btn" href="https://play.google.com/store/apps/details?id=com.regaldex.app&amp;referrer=utm_source%3Dregaldex-ratgeber%26utm_medium%3Dweb%26utm_campaign%3Dregalpruefung-protokoll-online" target="_blank" rel="noopener">App laden</a></nav></div><i class="dxu-lesen" aria-hidden="true"></i></div><!-- /dxu:kopf -->
 
-  <main class="wrap pt">
+    <main class="wrap pt">
       <p class="pt-crumb"><a href="index.html">Start</a> › <a href="ratgeber-regalinspektion.html">Ratgeber</a> › Protokoll online</p>
       <span class="pt-badge">Kostenloses Werkzeug · ohne Anmeldung</span>
       <h1>Regalinspektion – Checkliste angelehnt an DIN EN 15635: Protokoll <span class="pt-hl">online ausfüllen</span></h1>
