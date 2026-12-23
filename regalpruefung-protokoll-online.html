@@ -312,11 +312,54 @@
       .pt-sheet .unter, .pt-sheet .fuss { break-inside: avoid; }
       .pt-sheet, .pt-sheet * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
+    /* Ausgefülltes Beispiel, Fachteil, leere Checkliste (23.12.2026) */
+    .pt-oben { margin: 14px 0 18px; }
+    .pt-bsp { background: var(--pk); border: 1px solid var(--pr); border-radius: 16px; padding: 20px; margin: 16px 0; }
+    .pt-bsp p, .pt-fach p { font-size: 15.5px; line-height: 1.6; color: var(--pm); margin: 0 0 14px; }
+    .pt-bsp p:last-child { margin-bottom: 0; }
+    .pt-bsp dl { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; margin: 0 0 16px; }
+    .pt-bsp dt { font-size: 12.5px; color: var(--pm); line-height: 1.4; }
+    .pt-bsp dd { font-size: 15px; font-weight: 650; color: var(--pi); line-height: 1.4; margin: 0; }
+    .pt-bt { width: 100%; min-width: 0; border: 0; border-radius: 0; border-collapse: collapse; margin: 0 0 16px; font-size: 14.5px; line-height: 1.45; background: none; box-shadow: none; }
+    .pt-bt th, .pt-bt td { text-align: left; vertical-align: top; padding: 10px 10px 10px 0; border: 0; border-top: 1px solid var(--pr); background: none; color: var(--pm); font-size: inherit; font-weight: 400; letter-spacing: 0; }
+    .pt-bt thead th { border-top: 0; font-size: 12.5px; padding-top: 0; }
+    .pt-bt tbody th { color: var(--pi); font-weight: 700; }
+    .pt-bt tr:last-child td, .pt-bt tr:last-child th { border-bottom: 1px solid var(--pr); }
+    .pt-m { display: inline-block; white-space: nowrap; font-size: 12.5px; font-weight: 750; line-height: 1.3; padding: 4px 9px; border-radius: 999px; color: #fff; background: #15803D; }
+    .pt-m.vi { background: var(--pa-w); color: var(--pa-t); } .pt-m.na { background: #64748B; } .pt-m.or { background: #C2410C; } .pt-m.ro { background: #B91C1C; }
+    .pt-erg { border-left: 4px solid #C2410C; padding: 2px 0 2px 14px; margin: 0 0 16px; }
+    .pt-erg p { color: var(--pi); margin: 0 0 6px; }
+    .pt-ctab { display: grid; grid-template-columns: minmax(0, 1fr) 190px; gap: 24px; align-items: center; }
+    .pt-ctab img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--pr); }
+    #leer { display: none; }
+    @media (max-width: 640px) {
+      .pt-bsp { padding: 16px 14px; }
+      .pt-bsp dl { grid-template-columns: 1fr; }
+      .pt-bt, .pt-bt tbody { display: block; min-width: 0; overflow: visible; }
+      .pt-bt thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+      .pt-bt tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; padding: 11px 0; border-top: 1px solid var(--pr); }
+      .pt-bt th, .pt-bt td, .pt-bt tr:last-child td, .pt-bt tr:last-child th { display: block; border: 0; padding: 0; }
+      .pt-bt td:last-child { grid-column: 1 / -1; }
+      .pt-ctab { grid-template-columns: 1fr; }
+      .pt-ctab img { max-width: 230px; margin: 0 auto; }
+    }
+    @page hoch { size: A4 portrait; margin: 10mm 12mm; }
+    @media print {
+      body.dr-leer .pt > #protokoll { display: none !important; }
+      body.dr-leer .pt > #leer { display: block !important; page: hoch; }
+      #leer .sub { margin: 0 0 6px; font-size: 11.5px; } #leer .kopf { margin-bottom: 8px; font-size: 12px; } #leer .kopf div { min-height: 24px; padding-top: 5px; }
+      #leer table { font-size: 11px; line-height: 1.3; } #leer td { padding: 4px 5px; } #leer td small { font-size: 9px; line-height: 1.25; }
+      #leer .unter { margin-top: 30px; font-size: 11.5px; } #leer .fuss { font-size: 9.5px; line-height: 1.35; margin-top: 8px; }
+      #leer table { border-radius: 0; } #leer th, #leer td b { font-size: 11px; letter-spacing: 0; }
+      #leer th.k, #leer td.k { width: 46px; text-align: center; vertical-align: middle; }
+      #leer td.k i { display: inline-block; width: 13px; height: 13px; border: 1px solid #333; }
+      #leer .bem { width: 27%; }
+    }
   </style>
   <!-- dxu:start --><link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin /><link rel="stylesheet" href="/assets/seiten.css?v=2112a" /><script src="/assets/seiten.js?v=2112a" data-inhalt="Auf dieser Seite" defer></script><!-- dxu:ende -->
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Regalinspektion – Checkliste angelehnt an DIN EN 15635: Protokoll online (RegalDex)","url":"https://regaldex.dexware.app/regalpruefung-protokoll-online.html","description":"Protokoll für Regalprüfung und Regalinspektion angelehnt an DIN EN 15635 gratis online ausfüllen: 12 Prüfpunkte, Ampel mit Grenzwerten, PDF. Ohne Konto.","applicationCategory":"BusinessApplication","operatingSystem":"Browser","inLanguage":"de","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"datePublished":"2026-12-09","dateModified":"2026-12-15"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"RegalDex","item":"https://regaldex.dexware.app/"},{"@type":"ListItem","position":2,"name":"Ratgeber","item":"https://regaldex.dexware.app/ratgeber-regalinspektion.html"},{"@type":"ListItem","position":3,"name":"Protokoll online","item":"https://regaldex.dexware.app/regalpruefung-protokoll-online.html"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist das Protokoll für die Regalprüfung wirklich kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du brauchst kein Konto und keine Anmeldung, und es gibt keine Werbung. Du trägst deine Inspektionen ein und speicherst das Protokoll als PDF oder druckst es aus."}},{"@type":"Question","name":"Was gehört ins Protokoll einer Regalinspektion?","acceptedAnswer":{"@type":"Answer","text":"Datum, Ort, prüfende Person, festgestellte Schäden samt Ampeleinstufung und die eingeleiteten Maßnahmen, idealerweise mit Fotos. Nach § 14 BetrSichV sind die Ergebnisse aufzuzeichnen und aufzubewahren. Mehr im Ratgeber Regalinspektion."}},{"@type":"Question","name":"Welche Vorschriften gelten für die Regalprüfung?","acceptedAnswer":{"@type":"Answer","text":"Die Prüfpflicht ergibt sich aus der Betriebssicherheitsverordnung (§ 4 und § 14 BetrSichV), wie geprüft wird, beschreiben die DIN EN 15635 und die DGUV Information 208-061. Art, Umfang und Fristen legt der Arbeitgeber in der Gefährdungsbeurteilung fest; DIN EN 15635 nennt eine wöchentliche Sichtkontrolle und mindestens jährlich eine Experteninspektion. Mehr im Ratgeber Regalinspektion."}},{"@type":"Question","name":"Welche Grenzwerte gelten bei der Regalprüfung?","acceptedAnswer":{"@type":"Answer","text":"Für verformte Stützen wird mit einem geraden Lineal auf 1 m Messlänge gemessen: Bis 5 mm in Gassenrichtung und bis 3 mm quer zur Gasse gilt der Schaden als grün, bei Diagonalen und Horizontalen des Rahmens liegt die Grenze bei 10 mm. Bis zum Doppelten des Grenzwerts ist der Schaden orange, darüber rot. Maßgeblich bleiben der Normtext und die Angaben des Regalherstellers. Schritt für Schritt im Ratgeber Regalinspektion Schritt für Schritt."}},{"@type":"Question","name":"Ersetzt das Werkzeug die Regalinspektion?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die wöchentliche Sichtkontrolle übernimmt eine beauftragte, unterwiesene Person, die Experteninspektion eine fachlich befähigte Person. Das Werkzeug hält nur fest, was sie feststellen."}},{"@type":"Question","name":"Wo werden meine Einträge gespeichert?","acceptedAnswer":{"@type":"Answer","text":"Nur im Browser auf deinem Gerät, damit sie beim nächsten Besuch noch da sind. An uns oder an andere wird nichts übertragen. Auf einem anderen Gerät oder nach dem Löschen der Browserdaten sind die Einträge nicht mehr da. Speichere das Protokoll deshalb regelmäßig als PDF."}},{"@type":"Question","name":"Kann ich das Protokoll am Handy ausfüllen?","acceptedAnswer":{"@type":"Answer","text":"Ja, die Seite funktioniert am Handy, Tablet und PC. Für das PDF tippst du auf „Als PDF speichern“ und wählst im Druckfenster „Als PDF speichern“. Am iPhone geht das über das Druckfenster und dann „Teilen“."}},{"@type":"Question","name":"Was kann die RegalDex-App mehr?","acceptedAnswer":{"@type":"Answer","text":"In der App hängt jeder Schaden mit Foto an der betroffenen Regalzeile, Regalzeilen kennen Fach- und Feldlast, und mit Pro erinnert RegalDex wöchentlich an die Sichtkontrolle. Ein Lager bleibt dauerhaft kostenlos, das PDF hat dann ein Wasserzeichen."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ist das Protokoll für die Regalprüfung wirklich kostenlos?","acceptedAnswer":{"@type":"Answer","text":"Ja. Du brauchst kein Konto und keine Anmeldung, und es gibt keine Werbung. Du trägst deine Inspektionen ein und speicherst das Protokoll als PDF oder druckst es aus."}},{"@type":"Question","name":"Was gehört ins Protokoll einer Regalinspektion?","acceptedAnswer":{"@type":"Answer","text":"Datum, Ort, prüfende Person, festgestellte Schäden samt Ampeleinstufung und die eingeleiteten Maßnahmen, idealerweise mit Fotos. Nach § 14 BetrSichV sind die Ergebnisse aufzuzeichnen und aufzubewahren. Mehr im Ratgeber Regalinspektion."}},{"@type":"Question","name":"Welche Vorschriften gelten für die Regalprüfung?","acceptedAnswer":{"@type":"Answer","text":"Die Prüfpflicht ergibt sich aus der Betriebssicherheitsverordnung (§ 4 und § 14 BetrSichV), wie geprüft wird, beschreiben die DIN EN 15635 und die DGUV Information 208-061. Art, Umfang und Fristen legt der Arbeitgeber in der Gefährdungsbeurteilung fest; DIN EN 15635 nennt eine wöchentliche Sichtkontrolle und mindestens jährlich eine Experteninspektion. Mehr im Ratgeber Regalinspektion."}},{"@type":"Question","name":"Welche Grenzwerte gelten bei der Regalprüfung?","acceptedAnswer":{"@type":"Answer","text":"Für verformte Stützen wird mit einem geraden Lineal auf 1 m Messlänge gemessen: Bis 5 mm in Gassenrichtung und bis 3 mm quer zur Gasse gilt der Schaden als grün, bei Diagonalen und Horizontalen des Rahmens liegt die Grenze bei 10 mm. Bis zum Doppelten des Grenzwerts ist der Schaden orange, darüber rot. Maßgeblich bleiben der Normtext und die Angaben des Regalherstellers. Schritt für Schritt im Ratgeber Regalinspektion Schritt für Schritt."}},{"@type":"Question","name":"Ersetzt das Werkzeug die Regalinspektion?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die wöchentliche Sichtkontrolle übernimmt eine beauftragte, unterwiesene Person, die Experteninspektion eine fachlich befähigte Person. Das Werkzeug hält nur fest, was sie feststellen."}},{"@type":"Question","name":"Gibt es die Checkliste auch leer zum Ausdrucken?","acceptedAnswer":{"@type":"Answer","text":"Ja. Der Knopf „Leere Checkliste drucken“ oben auf der Seite öffnet eine A4-Vorlage mit allen 12 Prüfpunkten und Feldern zum Ankreuzen. Im Druckfenster kannst du sie auch als PDF speichern."}},{"@type":"Question","name":"Darf ich eine verbogene Stütze wieder gerade richten?","acceptedAnswer":{"@type":"Answer","text":"Nein. Beschädigte Bauteile werden nicht gerichtet, sondern ausgetauscht, am besten mit Originalteilen. Danach trägst du die Behebung mit Datum und Name ein, und das Feld wird wieder freigegeben."}},{"@type":"Question","name":"Was kann die RegalDex-App mehr?","acceptedAnswer":{"@type":"Answer","text":"In der App hängt jeder Schaden mit Foto an der betroffenen Regalzeile, Regalzeilen kennen Fach- und Feldlast, und mit Pro erinnert RegalDex wöchentlich an die Sichtkontrolle. Ein Lager bleibt dauerhaft kostenlos, das PDF hat dann ein Wasserzeichen."}}]}</script>
 </head>
 <body>
 <!-- dxu:kopf --><div class="dxu-top"><div class="dxu-in"><a class="dxu-brand" href="/"><img src="/assets/apps/regaldex-192.webp" alt="" width="34" height="34" /><span>Regal<b>Dex</b></span></a><nav class="dxu-nav" aria-label="Seiten"><a href="/#funktionen">Funktionen</a><a href="/#preise">Preise</a><a href="/#faq">FAQ</a><a href="/ratgeber-regalinspektion.html">Ratgeber</a><a class="dxu-btn" href="https://play.google.com/store/apps/details?id=com.regaldex.app&amp;referrer=utm_source%3Dregaldex-ratgeber%26utm_medium%3Dweb%26utm_campaign%3Dregalpruefung-protokoll-online" target="_blank" rel="noopener">App laden</a></nav></div><i class="dxu-lesen" aria-hidden="true"></i></div><!-- /dxu:kopf -->
@@ -327,6 +370,7 @@
       <h1>Regalinspektion – Checkliste angelehnt an DIN EN 15635: Protokoll <span class="pt-hl">online ausfüllen</span></h1>
       <p class="pt-lead">Für die Regalprüfung mit Checkliste angelehnt an DIN EN 15635: Inspektion eintragen, 12 Prüfpunkte abhaken, Schäden als Grün, Orange oder Rot einstufen. Unten entsteht dein Protokoll der Regalinspektion, das du als PDF speicherst oder druckst. Kostenlos und ohne Konto. Deine Einträge bleiben auf deinem Gerät.</p>
       <p class="pt-meta">Kostenlos · Ohne Anmeldung · Für Lagerleitung, Sicherheitsbeauftragte, Logistik und Handel</p>
+      <p class="pt-oben"><button class="pt-btn klein" type="button" data-leer hidden>Leere Checkliste drucken (A4)</button></p>
       <p class="pt-wichtig"><strong>Wichtig:</strong> Das Werkzeug hilft dir, das Ergebnis sauber festzuhalten. Die Experteninspektion macht eine <strong>fachlich befähigte Person</strong>, die Wochenrunde eine beauftragte, unterwiesene Person; das Protokoll ersetzt diese Prüfung nicht.</p>
 
       <section class="pt-tool" id="t-kopf" aria-labelledby="h-kopf">
@@ -461,7 +505,7 @@
 
       <div class="pt-tool" id="t-aktionen">
         <h2><span class="pt-nr">3</span>Speichern</h2>
-        <p class="pt-txt">Unten siehst du dein Protokoll. Speichere es regelmäßig als PDF: Das ist deine Sicherung, falls die Browserdaten gelöscht werden.</p>
+        <p class="pt-txt">Unten siehst du dein Protokoll. Speichere es regelmäßig als PDF: Das ist deine Sicherung, falls die Browserdaten gelöscht werden. Am Handy geht das genauso: im Druckfenster „Als PDF speichern“ wählen, am iPhone über „Teilen“.</p>
         <div class="pt-bar">
           <button class="pt-btn" type="button" id="a-pdf">Als PDF speichern / drucken</button>
           <button class="pt-btn leise" type="button" id="a-csv">Als Tabelle (CSV, Excel)</button>
@@ -500,6 +544,57 @@
         <p>Datum, Regalzeile und Befund trägst du hier selbst ein, genau wie auf Papier. In der RegalDex-App hängt jeder Schaden mit Foto an der betroffenen Regalzeile, jede Inspektion bekommt einen GPS-Stempel, und Regalzeilen kennen ihre Fach- und Feldlast. Daraus entsteht dein Regal-Prüfbuch als PDF.</p>
       </div>
 
+      <h2 class="pt-faq-h" id="beispiel">Beispiel: ausgefülltes Protokoll einer Regalinspektion</h2>
+      <div class="pt-bsp">
+        <p>Ein erfundenes Beispiel, wie ein fertiger Eintrag aussehen kann: Palettenregal, Experteninspektion, eine angefahrene Stütze. Zeile, Feld und Messwert stehen dabei, damit der Schaden beim nächsten Mal wiedergefunden wird.</p>
+        <dl>
+          <div><dt>Betrieb</dt><dd>Muster Logistik GmbH</dd></div>
+          <div><dt>Lager</dt><dd>Halle 1, Regalzeile A03, Palettenregal, 6 m hoch</dd></div>
+          <div><dt>Prüfung</dt><dd>Experteninspektion, 14.01.2027</dd></div>
+          <div><dt>Geprüft von</dt><dd>M. Beispiel, befähigte Person</dd></div>
+        </dl>
+        <table class="pt-bt">
+          <thead><tr><th scope="col">Prüfpunkt</th><th scope="col">Ergebnis</th><th scope="col">Was im Protokoll steht</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1. Belastungsschilder</th><td><span class="pt-m">i. O.</span></td><td>Vorhanden, lesbar, passen zur Zahl der Ebenen</td></tr>
+            <tr><th scope="row">2. Anfahrschutz</th><td><span class="pt-m or">Mangel</span></td><td>An Feld 4 verbogen, wird mit der Stütze getauscht</td></tr>
+            <tr><th scope="row">3. Stützen / Rahmen</th><td><span class="pt-m or">Mangel</span></td><td>Feld 4, vordere Stütze rechts: 7 mm Verformung in Gassenrichtung, gemessen mit Lineal auf 1 m</td></tr>
+            <tr><th scope="row">4. Fußplatten &amp; Verankerung</th><td><span class="pt-m">i. O.</span></td><td>Alle Anker fest, auch an Feld 4</td></tr>
+            <tr><th scope="row">5. Lotrechtstellung</th><td><span class="pt-m">i. O.</span></td><td>9 mm Abweichung bei 6 m Höhe, erlaubt sind 17 mm</td></tr>
+            <tr><th scope="row">6. Diagonalen / Aussteifung</th><td><span class="pt-m">i. O.</span></td><td>Vollständig, keine Verformung</td></tr>
+            <tr><th scope="row">7. Traversen (Längsträger)</th><td><span class="pt-m">i. O.</span></td><td>Keine bleibende Durchbiegung nach dem Entladen</td></tr>
+            <tr><th scope="row">8. Sicherungsstifte</th><td><span class="pt-m">i. O.</span></td><td>An jeder Traverse beidseitig eingerastet</td></tr>
+            <tr><th scope="row">9. Korrosion / Beschichtung</th><td><span class="pt-m">i. O.</span></td><td>Lack am Stützenfuß Feld 2 abgeplatzt, kein Rost</td></tr>
+            <tr><th scope="row">10. Beladung / Überlastung</th><td><span class="pt-m">i. O.</span></td><td>Fach- und Feldlast eingehalten</td></tr>
+            <tr><th scope="row">11. Paletten &amp; Ladehilfsmittel</th><td><span class="pt-m">i. O.</span></td><td>Eine Palette mit gebrochenem Brett aussortiert</td></tr>
+            <tr><th scope="row">12. Gassen &amp; Verkehrswege</th><td><span class="pt-m">i. O.</span></td><td>Frei, Markierung sichtbar</td></tr>
+          </tbody>
+        </table>
+        <div class="pt-erg">
+          <p><strong>Einstufung:</strong> Orange, gefährlich</p>
+          <p><strong>Maßnahme:</strong> Feld 4 entlastet und abgesperrt, Stütze und Anfahrschutz bestellt, Tausch bis 11.02.2027</p>
+          <p><strong>Nächste Inspektion:</strong> 14.01.2028, dazwischen jede Woche Sichtkontrolle</p>
+        </div>
+        <p><strong>Warum bis 11.02.?</strong> Ist ein oranger Schaden vier Wochen nach der ersten Kennzeichnung nicht repariert, wird er als rot neu gekennzeichnet. Feld 4 bleibt bis zum Tausch leer und wird erst nach der Reparatur wieder freigegeben.</p>
+      </div>
+
+      <h2 class="pt-faq-h" id="messwerte">Vom Messwert zur Ampel: Beispiele zum Nachrechnen</h2>
+      <div class="pt-bsp">
+        <p>Gemessen wird mit einem geraden Lineal, das auf 1&nbsp;m Länge am Bauteil anliegt. Bis zum Grenzwert ist der Schaden grün, bis zum Doppelten orange, darüber rot.</p>
+        <table class="pt-bt">
+          <thead><tr><th scope="col">Gemessen</th><th scope="col">Einstufung</th><th scope="col">Rechnung</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Stütze in Gassenrichtung: 4&nbsp;mm</th><td><span class="pt-m">Grün</span></td><td>Grenzwert 5&nbsp;mm nicht überschritten. Kennzeichnen und weiter beobachten.</td></tr>
+            <tr><th scope="row">Stütze in Gassenrichtung: 7&nbsp;mm</th><td><span class="pt-m or">Orange</span></td><td>Über 5&nbsp;mm, aber nicht über 10&nbsp;mm. Feld entlasten und reparieren.</td></tr>
+            <tr><th scope="row">Stütze quer zur Gasse: 7&nbsp;mm</th><td><span class="pt-m ro">Rot</span></td><td>Grenzwert 3&nbsp;mm, das Doppelte sind 6&nbsp;mm. Sofort entladen und sperren.</td></tr>
+            <tr><th scope="row">Diagonale im Rahmen: 12&nbsp;mm</th><td><span class="pt-m or">Orange</span></td><td>Über 10&nbsp;mm, aber nicht über 20&nbsp;mm.</td></tr>
+          </tbody>
+        </table>
+        <p>Dieselben 7&nbsp;mm sind also einmal orange und einmal rot. Schreib deshalb immer die Richtung dazu.</p>
+        <p><strong>Steht der Rahmen im Lot?</strong> Erlaubt ist höchstens 1/350 der Höhe. Das sind rund 11&nbsp;mm bei 4&nbsp;m, 17&nbsp;mm bei 6&nbsp;m und 22&nbsp;mm bei 8&nbsp;m Höhe.</p>
+        <p>Die Zahlen sind Orientierungswerte. Maßgeblich sind der Normtext und die Angaben des Regalherstellers, im Zweifel entscheidet die befähigte Person.</p>
+      </div>
+
       <div class="pt-liste">
         <h2>So hat dein Protokoll den meisten Wert</h2>
         <ul>
@@ -534,12 +629,12 @@
           <p>Nein. Die wöchentliche Sichtkontrolle übernimmt eine beauftragte, unterwiesene Person, die Experteninspektion eine fachlich befähigte Person. Das Werkzeug hält nur fest, was sie feststellen.</p>
         </details>
         <details>
-          <summary>Wo werden meine Einträge gespeichert?</summary>
-          <p>Nur im Browser auf deinem Gerät, damit sie beim nächsten Besuch noch da sind. An uns oder an andere wird nichts übertragen. Auf einem anderen Gerät oder nach dem Löschen der Browserdaten sind die Einträge nicht mehr da. Speichere das Protokoll deshalb regelmäßig als PDF.</p>
+          <summary>Gibt es die Checkliste auch leer zum Ausdrucken?</summary>
+          <p>Ja. Der Knopf „Leere Checkliste drucken“ oben auf der Seite öffnet eine A4-Vorlage mit allen 12 Prüfpunkten und Feldern zum Ankreuzen. Im Druckfenster kannst du sie auch als PDF speichern.</p>
         </details>
         <details>
-          <summary>Kann ich das Protokoll am Handy ausfüllen?</summary>
-          <p>Ja, die Seite funktioniert am Handy, Tablet und PC. Für das PDF tippst du auf „Als PDF speichern“ und wählst im Druckfenster „Als PDF speichern“. Am iPhone geht das über das Druckfenster und dann „Teilen“.</p>
+          <summary>Darf ich eine verbogene Stütze wieder gerade richten?</summary>
+          <p>Nein. Beschädigte Bauteile werden nicht gerichtet, sondern ausgetauscht, am besten mit Originalteilen. Danach trägst du die Behebung mit Datum und Name ein, und das Feld wird wieder freigegeben.</p>
         </details>
         <details>
           <summary>Was kann die RegalDex-App mehr?</summary>
@@ -547,10 +642,13 @@
         </details>
       </div>
 
-      <div class="pt-cta">
-        <h2>Lieber direkt in der Gasse dokumentieren?</h2>
-        <p>RegalDex führt dich mit 12 Prüfpunkten durch die Regalinspektion, stuft jeden Schaden als Grün, Orange oder Rot ein und macht daraus dein Regal-Prüfbuch als PDF. Ein Lager bleibt dauerhaft kostenlos. Am iPhone läuft RegalDex <a href="index.html#iphone">im Browser</a>.</p>
-        <a class="pt-btn" href="https://play.google.com/store/apps/details?id=com.regaldex.app&amp;referrer=utm_source%3Dregaldex-ratgeber%26utm_medium%3Dweb%26utm_campaign%3Dregalpruefung-protokoll-online">RegalDex im Play Store →</a>
+      <div class="pt-cta pt-ctab">
+        <div>
+          <h2>Lieber direkt in der Gasse dokumentieren?</h2>
+          <p>RegalDex führt dich mit 12 Prüfpunkten durch die Regalinspektion, stuft jeden Schaden als Grün, Orange oder Rot ein und macht daraus dein Regal-Prüfbuch als PDF. Ein Lager bleibt dauerhaft kostenlos. Am iPhone läuft RegalDex <a href="index.html#iphone">im Browser</a>.</p>
+          <a class="pt-btn" href="https://play.google.com/store/apps/details?id=com.regaldex.app&amp;referrer=utm_source%3Dregaldex-ratgeber%26utm_medium%3Dweb%26utm_campaign%3Dregalpruefung-protokoll-online">RegalDex im Play Store →</a>
+        </div>
+        <img src="assets/shots/regaldex-schaeden-480.webp" srcset="assets/shots/regaldex-schaeden-480.webp 480w, assets/shots/regaldex-schaeden-720.webp 720w" sizes="230px" width="480" height="899" alt="RegalDex: Liste offener Schäden mit Ampel und Frist" loading="lazy" decoding="async" />
       </div>
 
       <section class="pt-quellen" id="quellen" aria-labelledby="h-quellen">
@@ -831,5 +929,35 @@
       zeichnen();
     })();
   </script>
+  <script>
+    // Leere Checkliste zum Drucken: wird aus den Prüfpunkten dieser Seite aufgebaut
+    (function () {
+      var L = {"titel":"Checkliste Regalinspektion","unter":"12 Prüfpunkte, angelehnt an DIN EN 15635 und DGUV Information 208-061","kopf":["Betrieb / Firma","Lager / Anschrift","Regalzeile / Bereich","Regalart","Datum","Art der Prüfung"],"ende":["Einstufung (Grün / Orange / Rot)","Nächste Inspektion","Maßnahme","Repariert und freigegeben am"],"unterschrift":["Datum, Unterschrift prüfende Person","Gesehen: Datum, Unterschrift Betreiber / Lagerleitung"],"fuss":"Vorlage von RegalDex (regaldex.dexware.app). Ersetzt nicht die Inspektion durch eine fachlich befähigte Person. Privates Angebot von Dexware – keine Behörden-Vorlage, keine Rechtsberatung; maßgeblich sind Gefährdungsbeurteilung und Herstellerangaben."};
+      var haupt = document.querySelector('.pt'), knoepfe = document.querySelectorAll('[data-leer]');
+      function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+      function weg() { document.body.classList.remove('dr-leer'); }
+      function bauen() {
+        if (document.getElementById('leer')) return;
+        var z = '';
+        Array.prototype.forEach.call(document.querySelectorAll('.pt-punkt .pt-ptext'), function (p) {
+          z += '<tr><td><b>' + esc(p.querySelector('b').textContent) + '</b><small>' + esc(p.querySelector('span').textContent) + '</small></td>' + '<td class="k"><i></i></td><td class="k"><i></i></td><td class="k"><i></i></td><td class="bem"></td></tr>';
+        });
+        var b = document.createElement('div');
+        b.className = 'pt-sheet'; b.id = 'leer';
+        b.innerHTML = '<h3>' + esc(L.titel) + '</h3><p class="sub">' + esc(L.unter) + '</p><div class="kopf">' + L.kopf.map(function (k) { return '<div><b>' + esc(k) + ':</b></div>'; }).join('') + '</div>'
+          + '<table><thead><tr><th scope="col">Prüfpunkt</th><th scope="col" class="k">i. O.</th><th scope="col" class="k">Mangel</th><th scope="col" class="k">entfällt</th><th scope="col">Bemerkung</th></tr></thead><tbody>' + z + '</tbody></table>'
+          + '<div class="kopf" style="margin-top:12px">' + L.ende.map(function (k) { return '<div><b>' + esc(k) + ':</b></div>'; }).join('') + '</div>'
+          + '<div class="unter">' + L.unterschrift.map(function (k) { return '<div>' + esc(k) + '</div>'; }).join('') + '</div><p class="fuss">' + esc(L.fuss) + '</p>';
+        haupt.appendChild(b);
+      }
+      Array.prototype.forEach.call(knoepfe, function (k) {
+        k.hidden = false;
+        k.addEventListener('click', function () { bauen(); document.body.classList.add('dr-leer'); window.print(); });
+      });
+      window.addEventListener('afterprint', weg);
+      document.getElementById('a-pdf').addEventListener('click', weg, true);
+    })();
+  </script>
+
 </body>
 </html>
