@@ -45,7 +45,7 @@ Für Lagerleitung, Logistik, Handel und Handwerk.
 ## Kurz beantwortet
 
 - Was verlangt die DIN EN 15635 bei der Regalinspektion? Zwei Ebenen: eine regelmäßige Sichtkontrolle, meist wöchentlich, und mindestens alle 12 Monate eine Experteninspektion durch eine fachlich befähigte Person.
-- Wer darf die Regalinspektion durchführen? Die wöchentliche Sichtkontrolle übernimmt eine vom Betreiber beauftragte, unterwiesene Person, die jährliche Experteninspektion eine fachlich befähigte Person (Regalinspekteur), etwa ein entsprechend geschulter interner Mitarbeiter oder ein externer Sachkundiger.
+- Wer darf die Regalinspektion durchführen? Die wöchentliche Sichtkontrolle übernimmt eine vom Betreiber beauftragte, dafür befähigte Person, die jährliche Experteninspektion eine fachlich befähigte Person (Regalinspekteur), etwa ein entsprechend geschulter interner Mitarbeiter oder ein externer Sachkundiger.
 - Ist die Regalprüfung gesetzlich Pflicht? Ja. Lagerregale sind Arbeitsmittel im Sinne der BetrSichV, der Arbeitgeber lässt sie auf Grundlage seiner Gefährdungsbeurteilung prüfen. In Österreich und der Schweiz gibt es keine eigene gesetzliche Frist für ortsfeste Regale, dort zählen Norm und Gefährdungsbeurteilung.
 - Gibt es eine App für die Regalprüfung nach DIN EN 15635? Ja. RegalDex ist genau dafür gebaut: 12 Prüfpunkte angelehnt an DIN EN 15635, Schäden mit Foto und Ampel, Regalzeilen mit Fach- und Feldlast und am Ende ein PDF fürs Prüfbuch.
 - Welche Regalschäden kommen am häufigsten vor? Angefahrene Stützen durch Staplerkontakt, verbogene Traversen, fehlende Sicherungsstifte, überschrittene Fach- oder Feldlast, fehlende Belastungsschilder sowie lockere Fußplatten und Bodenanker.
