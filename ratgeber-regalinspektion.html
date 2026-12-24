@@ -124,6 +124,11 @@
     .sticker p { font-size: 14.5px; color: #abb0b7; margin: 0; }
 
     /* Fristen-Tabelle */
+    .kurz { margin: 26px 0; }
+    .kurz p { margin: 0 0 10px; }
+    .kurz p:last-child { margin: 0; }
+    table.werte { min-width: 0; }
+    @media (max-width: 560px) { .werte th, .werte td { padding: 10px 8px; font-size: 13.5px; } }
     .table-scroll { overflow-x: auto; margin: 20px 0; }
     table { width: 100%; border-collapse: collapse; background: #1e1b12;
       border: 2px solid #1C232C; border-radius: 12px; overflow: hidden; min-width: 480px; }
@@ -188,6 +193,12 @@
   </div>
 
   <div class="wrap">
+    <div class="note kurz" id="kurz">
+      <p><b>Ist die Regalprüfung Pflicht?</b> Ja, sobald Regale mit Stapler oder anderen Flurförderzeugen be- und entladen werden, und bei kraftbetriebenen Regalen immer. Für Regale, die nur von Hand beladen werden, ist laut DGUV meist keine regelmäßige Prüfung nötig.</p>
+      <p><b>Wie oft?</b> DIN&nbsp;EN&nbsp;15635 nennt mindestens alle 12 Monate eine Prüfung durch eine befähigte Person. Dazu kommt eine Sichtkontrolle, üblicherweise jede Woche.</p>
+      <p><b>Welche Grenzwerte?</b> Verformte Stützen, gemessen auf 1&nbsp;m Länge: bis 5&nbsp;mm in Gassenrichtung, bis 3&nbsp;mm quer dazu. <a href="#grenzwerte">Alle Werte als Tabelle</a></p>
+      <p><b>Ist die Norm ein Gesetz?</b> Nein. Die Pflicht kommt aus §&nbsp;14 BetrSichV. Die Norm beschreibt, wie geprüft wird.</p>
+    </div>
     <nav class="toc" aria-label="Inhaltsverzeichnis">
       <strong>Inhalt</strong>
       <ol>
@@ -196,8 +207,9 @@
         <li><a href="#fristen">3. Wie oft prüfen? Fristen im Überblick</a></li>
         <li><a href="#ampel">4. Das Ampelverfahren bei Schäden</a></li>
         <li><a href="#schaeden">5. Typische Schadensbilder</a></li>
-        <li><a href="#doku">6. Dokumentationspflicht & Haftung</a></li>
-        <li><a href="#faq">7. Häufige Fragen (FAQ)</a></li>
+        <li><a href="#unterweisung">6. Unterweisung der Beschäftigten</a></li>
+        <li><a href="#doku">7. Dokumentationspflicht & Haftung</a></li>
+        <li><a href="#faq">8. Häufige Fragen (FAQ)</a></li>
       </ol>
     </nav>
   </div>
@@ -215,6 +227,15 @@
           Arbeitgeber auf Basis einer <strong>Gefährdungsbeurteilung</strong> fest (§&nbsp;3 Abs.&nbsp;6
           BetrSichV). Wiederkehrend zu prüfen sind Regale, die schädigenden Einflüssen ausgesetzt sind —
           typischerweise, wenn sie mit Staplern be- und entladen werden (§&nbsp;14 Abs.&nbsp;2).
+        </p>
+        <p>
+          <strong>Regale, die nur von Hand beladen werden,</strong> sind nicht ausgenommen. Laut DGUV lassen sich dort aber
+          Schäden oder Gefahren in der Regel ausschließen, dann kann die wiederkehrende Prüfung entfallen. Das entscheidet
+          die Gefährdungsbeurteilung.
+        </p>
+        <p>
+          <strong>Vor der ersten Benutzung</strong> gilt für jedes Regal: Nach der Montage prüft eine befähigte Person,
+          ob es nach den Vorgaben des Herstellers aufgebaut ist (§&nbsp;14 Abs.&nbsp;1). Das ist nach jeder Montage wieder nötig.
         </p>
         <p>
           Wie eine solche Prüfung konkret aussieht, beschreibt die europäische Norm
@@ -347,10 +368,46 @@
             </p>
           </div>
         </div>
+        <h3 id="grenzwerte">Grenzwerte nach DIN&nbsp;EN&nbsp;15635</h3>
         <p>
-          Die konkreten Grenzwerte — etwa die maximal zulässige Verformung eines Stützenprofils,
-          gemessen auf einer definierten Messlänge — nennt die Norm; im Zweifel entscheidet die
-          befähigte Person. Beschädigte Bauteile werden nicht gerichtet, sondern ausgetauscht. Wie gemessen wird und welche Grenzwerte gelten, zeigt der Ratgeber <a href="ratgeber-regalinspektion-ablauf.html">Regalinspektion Schritt für Schritt</a>.
+          Gemessen wird mit einem geraden Lineal, das auf 1&nbsp;m Länge am Bauteil anliegt. Der Abstand zwischen Lineal
+          und Bauteil entscheidet über die Stufe.
+        </p>
+        <div class="table-scroll">
+          <table class="werte">
+            <thead><tr><th>Bauteil</th><th>Grün</th><th>Orange</th><th>Rot</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Stütze in Gassenrichtung</strong></td><td>bis 5&nbsp;mm</td><td>bis 10&nbsp;mm</td><td>über 10&nbsp;mm</td></tr>
+              <tr><td><strong>Stütze quer zur Gasse</strong></td><td>bis 3&nbsp;mm</td><td>bis 6&nbsp;mm</td><td>über 6&nbsp;mm</td></tr>
+              <tr><td><strong>Diagonale oder Horizontale im Rahmen</strong></td><td>bis 10&nbsp;mm</td><td>bis 20&nbsp;mm</td><td>über 20&nbsp;mm</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          So fasst die DGUV Information 208-043 die Norm zusammen. Sie nennt noch weitere Werte:
+        </p>
+        <ul>
+          <li><strong>Traverse unter voller Last:</strong> höchstens 5&nbsp;mm Durchbiegung je Meter Spannweite. Ist es mehr, wird
+            das Regal entlastet und geklärt, ob es überladen war.</li>
+          <li><strong>Traverse nach dem Entladen:</strong> höchstens 1&nbsp;mm bleibende Durchbiegung je Meter.</li>
+          <li><strong>Traverse waagerecht verbogen:</strong> höchstens 2,5&nbsp;mm je Meter.</li>
+          <li><strong>Schiefe Stützen:</strong> Bei voller Beladung höchstens 1/200 der Höhe, das sind 5&nbsp;mm je Meter, längs und
+            in der Tiefe. Direkt nach der Montage, noch leer, gelten strengere Werte. Gibt der Hersteller weniger vor, gilt sein
+            Wert.</li>
+          <li><strong>Regale ohne solche Angaben,</strong> zum Beispiel Kragarm- und Einfahrregale: Jeder Schaden, der die
+            Sicherheit beeinträchtigen könnte, wird behoben, oder das Regal geht außer Betrieb.</li>
+        </ul>
+        <p>
+          Maßgeblich bleiben der Normtext und die Angaben des Herstellers, im Zweifel entscheidet die befähigte Person. Wie
+          genau gemessen wird, zeigt der Ratgeber <a href="ratgeber-regalinspektion-ablauf.html">Regalinspektion Schritt für Schritt</a>.
+        </p>
+        <h3 id="reparatur">Darf ein beschädigtes Regal repariert werden?</h3>
+        <p>
+          Ja, unter Bedingungen. Die DIN&nbsp;EN&nbsp;15635 verlangt dafür die Zustimmung des Lieferanten. Nach Auffassung der DGUV
+          darf auch eine Firma reparieren, die das Regal nicht hergestellt hat, selbst ohne diese Zustimmung. Sie muss dem
+          Betreiber garantieren und bescheinigen, dass das Regal mindestens so viel trägt wie im Neuzustand. Verlangt eine Behörde einen Nachweis, muss
+          die Firma ihn vorlegen. Werden Teile ersetzt, dann durch Originalbauteile. Unsachgemäßes Schweißen an Stützen kann
+          zum Einsturz führen.
         </p>
       </section>
 
@@ -401,6 +458,28 @@
         </div>
       </section>
 
+      <section id="unterweisung">
+        <div class="eyebrow">Unterweisung</div>
+        <h2>Müssen Beschäftigte zu Regalen unterwiesen werden?</h2>
+        <p>
+          Ja. Wer ein- und auslagert, muss die Gefahren kennen. Unterwiesen wird <strong>mindestens einmal im Jahr</strong>,
+          und das wird dokumentiert (§&nbsp;4 DGUV Vorschrift&nbsp;1). Grundlage ist die Betriebsanweisung für das Lager.
+          Ein allgemeines Muster dafür steht in Anhang&nbsp;4 der DGUV Information 208-061.
+        </p>
+        <p>Diese Punkte aus der DGUV Information gehören hinein:</p>
+        <ul>
+          <li>Die zulässige Last auf dem Schild wird nie überschritten.</li>
+          <li>Paletten werden nicht hart abgesetzt.</li>
+          <li>Nichts darf herausfallen oder in den Verkehrsweg ragen.</li>
+          <li>Mängel werden sofort gemeldet. Bis sie behoben sind, wird der Bereich nicht benutzt.</li>
+          <li>Umgebaut wird nur im leeren Zustand, und nur von Personen, die dafür besonders unterwiesen sind.</li>
+        </ul>
+        <p>
+          Einen Plan für alle Unterweisungen des Jahres zum Ausdrucken gibt es hier:
+          <a href="https://schutzdex.dexware.app/ratgeber-unterweisungsthemen.html#unterweisungsplan">Unterweisungsplan 2027</a>.
+        </p>
+      </section>
+
       <section id="doku">
         <div class="eyebrow">Nachweis</div>
         <h2>Dokumentationspflicht & Haftung</h2>
@@ -445,7 +524,7 @@
           Experteninspektion. Gespeicherte Inspektionen lassen sich nicht umschreiben, Korrekturen laufen über ein
           Storno mit Begründung. So liegt die Dokumentation im Ernstfall fertig vor.
         </p>
-        <a class="btn" href="index.html">RegalDex ansehen →</a>
+        <a class="btn" href="/">RegalDex ansehen →</a>
       </div>
 
       <section id="faq">
@@ -455,10 +534,7 @@
           <details>
             <summary>Ist eine Regalinspektion gesetzlich Pflicht?</summary>
             <p>
-              Ja. Regale sind Arbeitsmittel und unterliegen der Betriebssicherheitsverordnung
-              (BetrSichV). Der Arbeitgeber muss sie auf Grundlage einer Gefährdungsbeurteilung prüfen
-              lassen. Wie die Prüfung auszusehen hat, beschreibt die DIN&nbsp;EN&nbsp;15635, ergänzt
-              durch die DGUV Information 208-061.
+              Ja, sobald Regale beschädigt werden können und das gefährlich wäre, vor allem bei Beladung mit Stapler. Grundlage ist §&nbsp;14 der Betriebssicherheitsverordnung. Bei Regalen, die nur von Hand beladen werden, kann die wiederkehrende Prüfung laut DGUV in der Regel entfallen, wenn die Gefährdungsbeurteilung das trägt. Nach jeder Montage wird aber jedes Regal vor der ersten Benutzung geprüft. Wie geprüft wird, beschreibt die DIN&nbsp;EN&nbsp;15635.
             </p>
           </details>
           <details>
@@ -486,6 +562,24 @@
               (gefährlich — Bereich entlasten und reparieren, bis dahin nicht neu beladen) und Rot
               (kritisch — sofort entlasten, sperren, kennzeichnen und erst nach fachgerechter
               Reparatur wieder freigeben).
+            </p>
+          </details>
+          <details>
+            <summary>Welche Grenzwerte gelten bei der Regalprüfung?</summary>
+            <p>
+              Gemessen wird mit einem geraden Lineal auf 1 m Länge. Stützen sind bis 5 mm in Gassenrichtung und bis 3 mm quer zur Gasse grün, Diagonalen und Horizontalen des Rahmens bis 10 mm. Bis zum Doppelten ist der Schaden orange, darüber rot. Maßgeblich bleiben der Normtext und die Angaben des Herstellers.
+            </p>
+          </details>
+          <details>
+            <summary>Darf ein beschädigtes Regal repariert werden?</summary>
+            <p>
+              Ja, unter Bedingungen. Die DIN&nbsp;EN&nbsp;15635 verlangt dafür die Zustimmung des Lieferanten. Nach Auffassung der DGUV darf auch eine Firma reparieren, die das Regal nicht hergestellt hat, selbst ohne diese Zustimmung. Sie muss dem Betreiber garantieren und bescheinigen, dass das Regal mindestens so viel trägt wie im Neuzustand. Werden Teile ersetzt, dann durch Originalbauteile.
+            </p>
+          </details>
+          <details>
+            <summary>Müssen Beschäftigte jährlich zu Regalen unterwiesen werden?</summary>
+            <p>
+              Ja. Nach §&nbsp;4 DGUV Vorschrift 1 wird mindestens einmal im Jahr unterwiesen, und das wird dokumentiert. Im Lager gehören dazu die zulässigen Lasten, das richtige Einlagern, das Melden von Mängeln und wann ein Bereich gesperrt wird.
             </p>
           </details>
           <details>
@@ -521,6 +615,10 @@
         <li><a href="https://www.gesetze-im-internet.de/betrsichv_2015/__14.html" rel="noopener">Betriebssicherheitsverordnung, §&nbsp;14 (Prüfung von Arbeitsmitteln)</a>, abgerufen am 24.12.2026</li>
         <li><a href="https://www.gesetze-im-internet.de/betrsichv_2015/__3.html" rel="noopener">Betriebssicherheitsverordnung, §&nbsp;3 (Gefährdungsbeurteilung, Prüffristen)</a>, abgerufen am 24.12.2026</li>
         <li><a href="https://vorschriften.bgn-branchenwissen.de/daten/dguv/208_061/6.htm" rel="noopener">DGUV Information 208-061 „Lagereinrichtungen und Ladungsträger“, Abschnitt 6</a>, abgerufen am 24.12.2026</li>
+        <li><a href="https://vorschriften.bgn-branchenwissen.de/daten/dguv/208_061/4.htm" rel="noopener">DGUV Information 208-061, Abschnitt 4 (Aufstellung, schiefe Stützen)</a>, abgerufen am 24.12.2026</li>
+        <li><a href="https://vorschriften.bgn-branchenwissen.de/daten/dguv/208_061/5.htm" rel="noopener">DGUV Information 208-061, Abschnitt 5 (Betrieb, Unterweisung)</a>, abgerufen am 24.12.2026</li>
+        <li><a href="https://vorschriften.bgn-branchenwissen.de/daten/dguv/1/4.htm" rel="noopener">DGUV Vorschrift 1, §&nbsp;4 (Unterweisung)</a>, abgerufen am 24.12.2026</li>
+        <li><a href="https://publikationen.dguv.de/regelwerk/informationen/785/sicherheit-von-regalen" rel="noopener">DGUV Information 208-043 „Sicherheit von Regalen“, Juni 2020 (Grenzwerte, Gefahrenstufen)</a>, abgerufen am 24.12.2026</li>
         <li><a href="https://dguv.de/fbhl/sachgebiete/foerdern-lagern-logistik/lagereinrichtungen-und-geraete/faq/index.jsp" rel="noopener">DGUV: Häufige Fragen zu Lagereinrichtungen (12 Monate, wöchentliche Kontrolle, wer prüfen darf)</a>, abgerufen am 24.12.2026</li>
         <li><a href="https://www.komnet.nrw.de/_sitetools/dialog/43460" rel="noopener">KomNet NRW: Welche Regale müssen geprüft werden?</a>, abgerufen am 24.12.2026</li>
       </ul>
@@ -539,7 +637,7 @@
       <div class="foot-inner">
         <span>© 2026 RegalDex · Dexware</span>
         <nav>
-          <a href="index.html">Start</a>
+          <a href="/">Start</a>
           <a href="ratgeber-regalinspektion.html">Ratgeber</a>
           <a href="ratgeber-fachlast-feldlast.html">Fachlast &amp; Feldlast</a>
           <a href="ratgeber-regalinspektion-ablauf.html">Regalinspektion Schritt für Schritt</a>
@@ -554,69 +652,93 @@
   </div>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Ist eine Regalinspektion gesetzlich Pflicht?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ja. Regale sind Arbeitsmittel und unterliegen der Betriebssicherheitsverordnung (BetrSichV). Der Arbeitgeber muss sie auf Grundlage einer Gefährdungsbeurteilung prüfen lassen. Wie die Prüfung auszusehen hat, beschreibt die DIN EN 15635, ergänzt durch die DGUV Information 208-061."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Wie oft müssen Regale geprüft werden?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Eine regelmäßige Sichtkontrolle durch eine beauftragte Person erfolgt in kurzen, betrieblich festgelegten Abständen — üblicherweise wöchentlich. Zusätzlich sieht DIN EN 15635 mindestens alle 12 Monate eine Experteninspektion durch eine befähigte Person vor. Nach besonderen Ereignissen wie einer Kollision wird außerplanmäßig geprüft."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Wer darf die Regalinspektion durchführen?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Die wöchentliche Sichtkontrolle übernimmt eine vom Betreiber beauftragte, dafür befähigte Person. Die jährliche Experteninspektion muss eine fachlich befähigte Person (Regalinspekteur) durchführen — ein entsprechend geschulter interner Mitarbeiter oder ein externer Sachkundiger."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Was bedeutet das Ampelverfahren nach DIN EN 15635?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Schäden werden in drei Stufen bewertet: Grün (im Grenzbereich, beobachten), Orange (gefährlich — Bereich entlasten und reparieren, bis dahin nicht neu beladen) und Rot (kritisch — sofort entlasten, sperren, kennzeichnen und erst nach fachgerechter Reparatur wieder freigeben)."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Was sind die häufigsten Regalschäden?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Am häufigsten sind angefahrene bzw. verformte Stützen durch Staplerkontakt, verbogene Traversen, fehlende Sicherungsstifte, überschrittene Fach- oder Feldlasten, fehlende oder unleserliche Belastungsschilder sowie lockere Fußplatten und Bodenanker."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Wie muss eine Regalinspektion dokumentiert werden?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Schriftlich, mit Datum, Ort, festgestellten Schäden samt Ampeleinstufung, den eingeleiteten Maßnahmen sowie Name und Unterschrift der prüfenden Person — idealerweise mit Fotos. Nach § 14 BetrSichV sind die Ergebnisse aufzuzeichnen und aufzubewahren. Üblich ist ein Regal-Prüfbuch oder ein digitaler Prüfbericht."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Was passiert bei einem Schadensfall ohne Dokumentation?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Fehlt der Nachweis der Inspektion, lässt sich im Nachhinein kaum belegen, dass der Betreiber seiner Prüfpflicht nachgekommen ist. Das kann zu zivil- und strafrechtlicher Verantwortung sowie zu Problemen mit dem Versicherungsschutz führen. Im Ernstfall gilt: nicht dokumentiert wie nicht geprüft."
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Ist eine Regalinspektion gesetzlich Pflicht?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, sobald Regale beschädigt werden können und das gefährlich wäre, vor allem bei Beladung mit Stapler. Grundlage ist § 14 der Betriebssicherheitsverordnung. Bei Regalen, die nur von Hand beladen werden, kann die wiederkehrende Prüfung laut DGUV in der Regel entfallen, wenn die Gefährdungsbeurteilung das trägt. Nach jeder Montage wird aber jedes Regal vor der ersten Benutzung geprüft. Wie geprüft wird, beschreibt die DIN EN 15635."
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Question",
+      "name": "Wie oft müssen Regale geprüft werden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Eine regelmäßige Sichtkontrolle durch eine beauftragte Person erfolgt in kurzen, betrieblich festgelegten Abständen — üblicherweise wöchentlich. Zusätzlich sieht DIN EN 15635 mindestens alle 12 Monate eine Experteninspektion durch eine befähigte Person vor. Nach besonderen Ereignissen wie einer Kollision wird außerplanmäßig geprüft."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wer darf die Regalinspektion durchführen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die wöchentliche Sichtkontrolle übernimmt eine vom Betreiber beauftragte, dafür befähigte Person. Die jährliche Experteninspektion muss eine fachlich befähigte Person (Regalinspekteur) durchführen — ein entsprechend geschulter interner Mitarbeiter oder ein externer Sachkundiger."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was bedeutet das Ampelverfahren nach DIN EN 15635?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Schäden werden in drei Stufen bewertet: Grün (im Grenzbereich, beobachten), Orange (gefährlich — Bereich entlasten und reparieren, bis dahin nicht neu beladen) und Rot (kritisch — sofort entlasten, sperren, kennzeichnen und erst nach fachgerechter Reparatur wieder freigeben)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Grenzwerte gelten bei der Regalprüfung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Gemessen wird mit einem geraden Lineal auf 1 m Länge. Stützen sind bis 5 mm in Gassenrichtung und bis 3 mm quer zur Gasse grün, Diagonalen und Horizontalen des Rahmens bis 10 mm. Bis zum Doppelten ist der Schaden orange, darüber rot. Maßgeblich bleiben der Normtext und die Angaben des Herstellers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Darf ein beschädigtes Regal repariert werden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, unter Bedingungen. Die DIN EN 15635 verlangt dafür die Zustimmung des Lieferanten. Nach Auffassung der DGUV darf auch eine Firma reparieren, die das Regal nicht hergestellt hat, selbst ohne diese Zustimmung. Sie muss dem Betreiber garantieren und bescheinigen, dass das Regal mindestens so viel trägt wie im Neuzustand. Werden Teile ersetzt, dann durch Originalbauteile."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Müssen Beschäftigte jährlich zu Regalen unterwiesen werden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. Nach § 4 DGUV Vorschrift 1 wird mindestens einmal im Jahr unterwiesen, und das wird dokumentiert. Im Lager gehören dazu die zulässigen Lasten, das richtige Einlagern, das Melden von Mängeln und wann ein Bereich gesperrt wird."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was sind die häufigsten Regalschäden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Am häufigsten sind angefahrene bzw. verformte Stützen durch Staplerkontakt, verbogene Traversen, fehlende Sicherungsstifte, überschrittene Fach- oder Feldlasten, fehlende oder unleserliche Belastungsschilder sowie lockere Fußplatten und Bodenanker."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie muss eine Regalinspektion dokumentiert werden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Schriftlich, mit Datum, Ort, festgestellten Schäden samt Ampeleinstufung, den eingeleiteten Maßnahmen sowie Name und Unterschrift der prüfenden Person — idealerweise mit Fotos. Nach § 14 BetrSichV sind die Ergebnisse aufzuzeichnen und aufzubewahren. Üblich ist ein Regal-Prüfbuch oder ein digitaler Prüfbericht."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was passiert bei einem Schadensfall ohne Dokumentation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fehlt der Nachweis der Inspektion, lässt sich im Nachhinein kaum belegen, dass der Betreiber seiner Prüfpflicht nachgekommen ist. Das kann zu zivil- und strafrechtlicher Verantwortung sowie zu Problemen mit dem Versicherungsschutz führen. Im Ernstfall gilt: nicht dokumentiert wie nicht geprüft."
+      }
+    }
+  ]
+}
+</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"RegalDex","item":"https://regaldex.dexware.app/"},{"@type":"ListItem","position":2,"name":"Ratgeber","item":"https://dexware.app/ratgeber.html"},{"@type":"ListItem","position":3,"name":"Regalinspektion","item":"https://regaldex.dexware.app/ratgeber-regalinspektion.html"}]}</script>
 </body>
 </html>
