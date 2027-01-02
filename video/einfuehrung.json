@@ -1,0 +1,20 @@
+{
+ "v": 1,
+ "fassungen": [
+  {
+   "sprache": "de",
+   "land": "dach",
+   "breite": 1080,
+   "hoehe": 1350,
+   "kapitel": [
+    {
+     "titel": "So geht’s",
+     "video": "de/so-gehts-9c1257-h.mp4",
+     "sekunden": 140,
+     "bytes": 7350593,
+     "bild": "de/so-gehts-bild-932463.webp"
+    }
+   ]
+  }
+ ]
+}
